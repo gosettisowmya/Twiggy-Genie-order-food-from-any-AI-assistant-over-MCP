@@ -1,0 +1,61 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html,
+  body {
+    font-family: 'Plus Jakarta Sans', 'Inter', system-ui, -apple-system, sans-serif;
+    background-color: #f8f7fc;
+    color: #0f172a;
+    overflow-x: hidden;
+  }
+}
+
+/* Crisp custom scrollbars */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+::-webkit-scrollbar-thumb {
+  background: #ddd6fe;
+  border-radius: 9999px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #a78bfa;
+}
+
+.bg-hero-lavender {
+  background:
+    radial-gradient(ellipse 65% 55% at 78% 35%, rgba(167, 139, 250, 0.28) 0%, rgba(237, 233, 254, 0.16) 45%, transparent 72%),
+    radial-gradient(ellipse 55% 50% at 15% 85%, rgba(124, 58, 237, 0.1) 0%, transparent 65%),
+    linear-gradient(180deg, #ffffff 0%, #f7f4ff 100%);
+}
+
+@keyframes tgFadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(6px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.animate-fade-in {
+  animation: tgFadeIn 0.25s ease-out both;
+}
+
+/* Consistent smooth transitions on interactive controls */
+button,
+a,
+input,
+select {
+  transition-property: color, background-color, border-color, box-shadow, transform, opacity;
+  transition-duration: 150ms;
+  transition-timing-function: ease;
+}
